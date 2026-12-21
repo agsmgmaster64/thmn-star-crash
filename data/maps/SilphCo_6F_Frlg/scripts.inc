@@ -91,7 +91,7 @@ SilphCo_6F_EventScript_Grunt2::
 	end
 
 SilphCo_6F_Text_RocketsTookOverBuilding::
-	.string "The [Rockets] came and took over\n"
+	.string "The ROCKETS came and took over\n"
 	.string "the building!$"
 
 SilphCo_6F_Text_BetterGetBackToWork::
@@ -114,24 +114,24 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
 	.string "someone like me to look after him.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
-	.string "[Team Rocket] is trying to conquer\n"
-	.string "the world with [Pokémon].$"
+	.string "TEAM ROCKET is trying to conquer\n"
+	.string "the world with POKéMON.$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
-	.string "[Team Rocket] ran away, and it's all\n"
+	.string "TEAM ROCKET ran away, and it's all\n"
 	.string "because of you!$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-	.string "They must have targeted [Silph] for\n"
-	.string "our [Pokémon] products.$"
+	.string "They must have targeted SILPH for\n"
+	.string "our POKéMON products.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-	.string "Come work for [Silph] when you\n"
+	.string "Come work for SILPH when you\n"
 	.string "get older.$"
 
 SilphCo_6F_Text_Grunt1Intro::
-	.string "I am one of the four [Rocket]\n"
-	.string "[Brothers]!$"
+	.string "I am one of the four ROCKET\n"
+	.string "BROTHERS!$"
 
 SilphCo_6F_Text_Grunt1Defeat::
 	.string "Flame out!$"
@@ -141,21 +141,21 @@ SilphCo_6F_Text_Grunt1PostBattle::
 	.string "My brothers will avenge me!$"
 
 SilphCo_6F_Text_TaylorIntro::
-	.string "That rotten [President]!\p"
+	.string "That rotten PRESIDENT!\p"
 	.string "Serves him right for shipping me\n"
-	.string "off to the [Tiksi Branch]!\p"
-	.string "That's why [Team Rocket] came after\n"
+	.string "off to the TIKSI BRANCH!\p"
+	.string "That's why TEAM ROCKET came after\n"
 	.string "us, I'm sure of it!$"
 
 SilphCo_6F_Text_TaylorDefeat::
 	.string "Shoot!$"
 
 SilphCo_6F_Text_TaylorPostBattle::
-	.string "[Tiksi Branch]?\n"
+	.string "TIKSI BRANCH?\n"
 	.string "It's in Russian no-man's-land!$"
 
 SilphCo_6F_Text_Grunt2Intro::
-	.string "You dare betray [Team Rocket]?$"
+	.string "You dare betray TEAM ROCKET?$"
 
 SilphCo_6F_Text_Grunt2Defeat::
 	.string "You traitor!$"
@@ -165,5 +165,6 @@ SilphCo_6F_Text_Grunt2PostBattle::
 	.string "betray us bad guys!$"
 
 SilphCo_6F_Text_FloorSign::
-	.string "[Silph Co. Head Office]\n"
+	.string "SILPH CO. HEAD OFFICE\n"
 	.string "6F$"
+

@@ -16,9 +16,10 @@ SilphCo_1F_EventScript_FloorSign::
 
 SilphCo_1F_Text_WelcomePresidentInBoardroom::
 	.string "Welcome.\p"
-	.string "The [President] is in the boardroom\n"
+	.string "The PRESIDENT is in the boardroom\n"
 	.string "on 11F.$"
 
 SilphCo_1F_Text_FloorSign::
-	.string "[Silph Co. Head Office]\n"
+	.string "SILPH CO. HEAD OFFICE\n"
 	.string "1F$"
+

@@ -65,7 +65,7 @@ FiveIsland_ResortGorgeous_Text_CelinaDefeat::
 	.string "I feel like I'm whiting out…$"
 
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
-	.string "[Gillian]?\n"
+	.string "GILLIAN?\n"
 	.string "Please tilt your head slightly…\l"
 	.string "There! That's the look I want!$"
 
@@ -96,7 +96,7 @@ FiveIsland_ResortGorgeous_Text_JackiPostBattle::
 
 FiveIsland_ResortGorgeous_Text_GillianIntro::
 	.string "I'm thinking of having a pool\n"
-	.string "made specially for [Pokémon].$"
+	.string "made specially for POKéMON.$"
 
 FiveIsland_ResortGorgeous_Text_GillianDefeat::
 	.string "Oh, my goodness gracious!$"
@@ -130,8 +130,9 @@ FiveIsland_ResortGorgeous_Text_TobyPostBattle::
 	.string "How nonsensical.$"
 
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-	.string "[Selphy]: Thank you.\p"
+	.string "SELPHY: Thank you.\p"
 	.string "You may go now.$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
-	.string "[Selphy's House]$"
+	.string "SELPHY'S HOUSE$"
+

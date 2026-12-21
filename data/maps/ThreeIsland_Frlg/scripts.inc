@@ -382,7 +382,7 @@ ThreeIsland_EventScript_Biker6::
 	end
 
 ThreeIsland_Text_IslandSign::
-	.string "[Three Island]\n"
+	.string "THREE ISLAND\n"
 	.string "Kin Island of Family Bonding$"
 
 ThreeIsland_Text_IslandBelongsToUs::
@@ -394,7 +394,7 @@ ThreeIsland_Text_GoBackToKanto::
 	.string "We don't need you people bringing\n"
 	.string "your noise and trouble here!\p"
 	.string "We're asking you to go back to\n"
-	.string "[Kanto]!$"
+	.string "KANTO!$"
 
 ThreeIsland_Text_BossIsOnHisWay::
 	.string "Hey, go cry somewhere else.\n"
@@ -412,7 +412,7 @@ ThreeIsland_Text_WhosGonnaMakeMe::
 
 ThreeIsland_Text_AreYouBossGoBackToKanto::
 	.string "Are you the boss?\n"
-	.string "Go back to [Kanto] right now!$"
+	.string "Go back to KANTO right now!$"
 
 ThreeIsland_Text_JustGotHerePal::
 	.string "Hah?\p"
@@ -463,7 +463,7 @@ ThreeIsland_Text_Biker1PostBattle::
 	.string "Don't you dare laugh!$"
 
 ThreeIsland_Text_Biker2Intro::
-	.string "Aren't you from [Kanto]?\n"
+	.string "Aren't you from KANTO?\n"
 	.string "You should be on our side!$"
 
 ThreeIsland_Text_Biker2Defeat::
@@ -507,20 +507,20 @@ ThreeIsland_Text_PaxtonPostBattle::
 ThreeIsland_Text_ThankYouOhYourMonGotHurt::
 	.string "Thank you! Those goons were\n"
 	.string "nothing but bad trouble.\p"
-	.string "Oh, look, your [Pokémon] got hurt\n"
+	.string "Oh, look, your POKéMON got hurt\n"
 	.string "on my account.$"
 
 ThreeIsland_Text_GivenFullRestore::
 	.string "{PLAYER} was given\n"
-	.string "a [Full Restore].$"
+	.string "a FULL RESTORE.$"
 
 ThreeIsland_Text_OhYourBagIsFull::
 	.string "Oh?\n"
-	.string "Your [Bag] is full.$"
+	.string "Your BAG is full.$"
 
 ThreeIsland_Text_YouveGotImpressiveMons::
 	.string "You've got seriously impressive\n"
-	.string "[Pokémon] with you.$"
+	.string "POKéMON with you.$"
 
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 	.string "It'd be fantastic if someone as\n"
@@ -528,22 +528,23 @@ ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 	.string "I hope you'll at least stay here\n"
 	.string "a while.\p"
 	.string "…I beg your pardon?\n"
-	.string "You're looking for [Lostelle]?\p"
-	.string "[Lostelle] went off towards [Bond]\n"
-	.string "[Bridge] a while ago.$"
+	.string "You're looking for LOSTELLE?\p"
+	.string "LOSTELLE went off towards BOND\n"
+	.string "BRIDGE a while ago.$"
 
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
-	.string "[Three Island] is actually the most\n"
+	.string "THREE ISLAND is actually the most\n"
 	.string "populous of the islands here.\p"
 	.string "Still, it could be less sleepy.\p"
 	.string "But I wouldn't want to see goons\n"
-	.string "like those [Bikers] here again.$"
+	.string "like those BIKERS here again.$"
 
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
-	.string "I'm going to train my [Doduo] in the\n"
-	.string "[Berry Forest].\p"
+	.string "I'm going to train my DODUO in the\n"
+	.string "BERRY FOREST.\p"
 	.string "When it evolves, I'm going to play\n"
-	.string "a game on [Two Island].$"
+	.string "a game on TWO ISLAND.$"
 
 ThreeIsland_Text_Doduo::
-	.string "[Doduo]: Gigiih!$"
+	.string "DODUO: Gigiih!$"
+

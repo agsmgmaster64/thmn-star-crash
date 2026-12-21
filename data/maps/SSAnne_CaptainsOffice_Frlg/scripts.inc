@@ -47,45 +47,45 @@ SSAnne_CaptainsOffice_EventScript_Book::
 	end
 
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
-	.string "[Captain]: Ooargh…\n"
+	.string "CAPTAIN: Ooargh…\n"
 	.string "I feel hideous…\l"
 	.string "Urrp! Seasick…$"
 
 SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
-	.string "{PLAYER} rubbed the [Captain]'s\n"
+	.string "{PLAYER} rubbed the CAPTAIN's\n"
 	.string "back!\p"
 	.string "Rub-rub…\n"
 	.string "Rub-rub…$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-	.string "[Captain]: Whew! Thank you!\n"
+	.string "CAPTAIN: Whew! Thank you!\n"
 	.string "I'm feeling much better now.\p"
-	.string "You want to see my hidden [Cut]\n"
+	.string "You want to see my hidden CUT\n"
 	.string "technique?\p"
-	.string "I could show you my prized [Cut]\n"
+	.string "I could show you my prized CUT\n"
 	.string "technique if I weren't so ill…\p"
 	.string "I know! You can have this!\n"
-	.string "This [Hidden Machine]!\p"
-	.string "Teach [Cut] to your [Pokémon], and\n"
-	.string "you can see it [Cut] anytime!$"
+	.string "This HIDDEN MACHINE!\p"
+	.string "Teach CUT to your POKéMON, and\n"
+	.string "you can see it CUT anytime!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
 	.string "{PLAYER} obtained HM01\n"
-	.string "from the [Captain]!$"
+	.string "from the CAPTAIN!$"
 
 SSAnne_CaptainsOffice_Text_ExplainCut::
-	.string "Using [Cut], you can chop down\n"
+	.string "Using CUT, you can chop down\n"
 	.string "small trees.\p"
 	.string "Why not try it with the trees\n"
-	.string "around [Vermilion City]?$"
+	.string "around VERMILION CITY?$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
-	.string "[Captain]: …Whew!\p"
+	.string "CAPTAIN: …Whew!\p"
 	.string "Now that I'm not sick anymore,\n"
 	.string "I guess it's time.\p"
-	.string "The [S.S. Anne] will set sail soon!\p"
+	.string "The S.S. ANNE will set sail soon!\p"
 	.string "Farewell, until our return to\n"
-	.string "[Vermilion City]!$"
+	.string "VERMILION CITY!$"
 
 SSAnne_CaptainsOffice_Text_YouHaveNoRoomForThis::
 	.string "Oh, no!\n"
@@ -97,4 +97,5 @@ SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked::
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness::
 	.string "How to Conquer Seasickness…\n"
-	.string "The [Captain]'s reading this!$"
+	.string "The CAPTAIN's reading this!$"
+

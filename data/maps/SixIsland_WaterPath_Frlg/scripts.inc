@@ -20,7 +20,7 @@ SixIsland_WaterPath_Text_RoseDefeat::
 SixIsland_WaterPath_Text_RosePostBattle::
 	.string "I want to go to the woods over\n"
 	.string "there, but…\p"
-	.string "There are lots of [Bug Pokémon].\n"
+	.string "There are lots of BUG POKéMON.\n"
 	.string "They scare me a little.$"
 
 SixIsland_WaterPath_Text_EdwardIntro::
@@ -36,7 +36,7 @@ SixIsland_WaterPath_Text_EdwardPostBattle::
 
 SixIsland_WaterPath_Text_SamirIntro::
 	.string "What, you're suggesting that you're\n"
-	.string "sick of seeing [Swimmers] like me?\p"
+	.string "sick of seeing SWIMMERS like me?\p"
 	.string "Aww, don't be hatin'!$"
 
 SixIsland_WaterPath_Text_SamirDefeat::
@@ -44,7 +44,7 @@ SixIsland_WaterPath_Text_SamirDefeat::
 
 SixIsland_WaterPath_Text_SamirPostBattle::
 	.string "I couldn't lift the stigma of being\n"
-	.string "a [Swimmer]…$"
+	.string "a SWIMMER…$"
 
 SixIsland_WaterPath_Text_DeniseIntro::
 	.string "My boyfriend's always busy, so I\n"
@@ -55,7 +55,7 @@ SixIsland_WaterPath_Text_DeniseDefeat::
 
 SixIsland_WaterPath_Text_DenisePostBattle::
 	.string "When I can't be with my boyfriend,\n"
-	.string "I spend time with the [Pokémon] he\l"
+	.string "I spend time with the POKéMON he\l"
 	.string "gave me.$"
 
 SixIsland_WaterPath_Text_EarlIntro::
@@ -71,36 +71,36 @@ SixIsland_WaterPath_Text_EarlPostBattle::
 	.string "these parts?$"
 
 SixIsland_WaterPath_Text_MiuIntro::
-	.string "[Miu]: Hello, [Pokémon]!\n"
+	.string "MIU: Hello, POKéMON!\n"
 	.string "It's time to play!$"
 
 SixIsland_WaterPath_Text_MiuDefeat::
-	.string "[Miu]: Oh, no!\n"
+	.string "MIU: Oh, no!\n"
 	.string "Mommy!$"
 
 SixIsland_WaterPath_Text_MiuPostBattle::
-	.string "[Miu]: It makes me all sad inside\n"
+	.string "MIU: It makes me all sad inside\n"
 	.string "when we lose…$"
 
 SixIsland_WaterPath_Text_MiuNotEnoughMons::
-	.string "[Miu]: [Mia] and I are [Twins].\n"
+	.string "MIU: MIA and I are TWINS.\n"
 	.string "We want to battle together.$"
 
 SixIsland_WaterPath_Text_MiaIntro::
-	.string "[Mia]: Hello, [Pokémon]!\n"
+	.string "MIA: Hello, POKéMON!\n"
 	.string "It's time to battle!$"
 
 SixIsland_WaterPath_Text_MiaDefeat::
-	.string "[Mia]: You're mean!\n"
+	.string "MIA: You're mean!\n"
 	.string "You're bad for winning!$"
 
 SixIsland_WaterPath_Text_MiaPostBattle::
-	.string "[Mia]: Ohh…\n"
-	.string "I'm sorry, my [Pokémon]…$"
+	.string "MIA: Ohh…\n"
+	.string "I'm sorry, my POKéMON…$"
 
 SixIsland_WaterPath_Text_MiaNotEnoughMons::
-	.string "[Mia]: Oh, you only have one\n"
-	.string "[Pokémon]?\p"
+	.string "MIA: Oh, you only have one\n"
+	.string "POKéMON?\p"
 	.string "Don't you feel lonesome?$"
 
 SixIsland_WaterPath_Text_WantedUltimateHorn::
@@ -108,5 +108,6 @@ SixIsland_WaterPath_Text_WantedUltimateHorn::
 	.string "The Ultimate Horn!$"
 
 SixIsland_WaterPath_Text_RouteSign::
-	.string "[Water Path]\n"
-	.string "Leads to [Ruin Valley]$"
+	.string "WATER PATH\n"
+	.string "Leads to RUIN VALLEY$"
+

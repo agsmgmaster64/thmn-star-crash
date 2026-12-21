@@ -19,7 +19,7 @@ ThreeIsland_BondBridge_Text_NikkiDefeat::
 
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
 	.string "Perhaps that reek is your sweaty\n"
-	.string "[Pokémon]'s body odor…$"
+	.string "POKéMON's body odor…$"
 
 ThreeIsland_BondBridge_Text_VioletIntro::
 	.string "Where are you off to in such\n"
@@ -27,11 +27,11 @@ ThreeIsland_BondBridge_Text_VioletIntro::
 
 ThreeIsland_BondBridge_Text_VioletDefeat::
 	.string "You're raising some wonderful\n"
-	.string "[Pokémon].$"
+	.string "POKéMON.$"
 
 ThreeIsland_BondBridge_Text_VioletPostBattle::
 	.string "If you keep going this way, you'll\n"
-	.string "eventually reach [Berry Forest].$"
+	.string "eventually reach BERRY FOREST.$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
 	.string "My mommy said that I can't swim\n"
@@ -47,7 +47,7 @@ ThreeIsland_BondBridge_Text_AmiraPostBattle::
 
 ThreeIsland_BondBridge_Text_AlexisIntro::
 	.string "Yay, yay!\n"
-	.string "[Pokémon]!$"
+	.string "POKéMON!$"
 
 ThreeIsland_BondBridge_Text_AlexisDefeat::
 	.string "What happens now?$"
@@ -65,47 +65,48 @@ ThreeIsland_BondBridge_Text_TishaDefeat::
 	.string "Now will you please go away?$"
 
 ThreeIsland_BondBridge_Text_TishaPostBattle::
-	.string "A [Pokémon] bit through my \n"
+	.string "A POKéMON bit through my \n"
 	.string "swimsuit.\p"
 	.string "I can't get out of the water!$"
 
 ThreeIsland_BondBridge_Text_JoyIntro::
-	.string "[Joy]: We'll teach you what our\n"
-	.string "favorite [Pokémon] is!$"
+	.string "JOY: We'll teach you what our\n"
+	.string "favorite POKéMON is!$"
 
 ThreeIsland_BondBridge_Text_JoyDefeat::
-	.string "[Joy]: Ohh…\n"
-	.string "[Meg]!$"
+	.string "JOY: Ohh…\n"
+	.string "MEG!$"
 
 ThreeIsland_BondBridge_Text_JoyPostBattle::
-	.string "[Joy]: Wasn't that fun?\n"
+	.string "JOY: Wasn't that fun?\n"
 	.string "I hope we can battle again!$"
 
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
-	.string "[Joy]: I really want to battle with\n"
-	.string "[Meg].\p"
-	.string "One [Pokémon] isn't enough.$"
+	.string "JOY: I really want to battle with\n"
+	.string "MEG.\p"
+	.string "One POKéMON isn't enough.$"
 
 ThreeIsland_BondBridge_Text_MegIntro::
-	.string "[Meg]: We'll show you our favorite\n"
-	.string "[Pokémon].$"
+	.string "MEG: We'll show you our favorite\n"
+	.string "POKéMON.$"
 
 ThreeIsland_BondBridge_Text_MegDefeat::
-	.string "[Meg]: Ohh…\n"
-	.string "[Joy]!$"
+	.string "MEG: Ohh…\n"
+	.string "JOY!$"
 
 ThreeIsland_BondBridge_Text_MegPostBattle::
-	.string "[Meg]: [Joy], wasn't that fun?$"
+	.string "MEG: JOY, wasn't that fun?$"
 
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
-	.string "[Meg]: I want to battle together\n"
-	.string "with [Joy].\p"
-	.string "One [Pokémon] isn't enough.$"
+	.string "MEG: I want to battle together\n"
+	.string "with JOY.\p"
+	.string "One POKéMON isn't enough.$"
 
 ThreeIsland_BondBridge_Text_BerryForestAhead::
-	.string "[Berry Forest Ahead]$"
+	.string "BERRY FOREST AHEAD$"
 
 ThreeIsland_BondBridge_Text_BondBridgeSign::
-	.string "[Bond Bridge]\n"
+	.string "BOND BRIDGE\n"
 	.string "Please be quiet when crossing.\p"
-	.string "[Berry Forest Ahead]$"
+	.string "BERRY FOREST AHEAD$"
+

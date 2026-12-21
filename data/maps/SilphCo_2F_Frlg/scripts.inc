@@ -37,15 +37,15 @@ SilphCo_2F_EventScript_Grunt2::
 
 SilphCo_2F_Text_ConnorIntro::
 	.string "Help!\n"
-	.string "I'm a [Silph] employee.$"
+	.string "I'm a SILPH employee.$"
 
 SilphCo_2F_Text_ConnorDefeat::
 	.string "How did you know\n"
-	.string "I was a [Rocket]?$"
+	.string "I was a ROCKET?$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-	.string "I work for both [Silph] and [Team]\n"
-	.string "[Rocket].$"
+	.string "I work for both SILPH and TEAM\n"
+	.string "ROCKET.$"
 
 SilphCo_2F_Text_JerryIntro::
 	.string "It's off-limits here!\n"
@@ -78,33 +78,34 @@ SilphCo_2F_Text_Grunt2Defeat::
 	.string "I goofed!$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-	.string "[Silph Co.] will be associated with\n"
-	.string "[Team Rocket]!$"
+	.string "SILPH CO. will be associated with\n"
+	.string "TEAM ROCKET!$"
 
 Text_ThunderWaveTeach::
 	.string "Eeek!\n"
 	.string "No! Stop! Help!\p"
-	.string "Oh, you're not with [Team Rocket].\n"
+	.string "Oh, you're not with TEAM ROCKET.\n"
 	.string "I'm sorry, I thought…\p"
 	.string "Will you forgive me if I teach\n"
-	.string "you the [Thunder Wave] technique?$"
+	.string "you the THUNDER WAVE technique?$"
 
 Text_ThunderWaveDeclined::
 	.string "Oh…\n"
-	.string "But [Thunder Wave] is convenient…$"
+	.string "But THUNDER WAVE is convenient…$"
 
 Text_ThunderWaveWhichMon::
-	.string "Which [Pokémon] should I teach\n"
-	.string "[Thunder Wave]?$"
+	.string "Which POKéMON should I teach\n"
+	.string "THUNDER WAVE?$"
 
 Text_ThunderWaveTaught::
-	.string "[Thunder Wave] causes paralysis in\n"
-	.string "the target [Pokémon].\p"
-	.string "A paralyzed [Pokémon] may be unable\n"
+	.string "THUNDER WAVE causes paralysis in\n"
+	.string "the target POKéMON.\p"
+	.string "A paralyzed POKéMON may be unable\n"
 	.string "to move in battle.\p"
-	.string "It's an [Electric]-type move, so it\n"
-	.string "won't work on some [Pokémon].$"
+	.string "It's an ELECTRIC-type move, so it\n"
+	.string "won't work on some POKéMON.$"
 
 SilphCo_2F_Text_FloorSign::
-	.string "[Silph Co. Head Office]\n"
+	.string "SILPH CO. HEAD OFFICE\n"
 	.string "2F$"
+

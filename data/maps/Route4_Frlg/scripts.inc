@@ -18,11 +18,11 @@ Route4_EventScript_RouteSign::
 
 Route4_Text_TrippedOverGeodude::
 	.string "Ouch! I tripped over a rocky\n"
-	.string "[Pokémon], [Geodude]!$"
+	.string "POKéMON, GEODUDE!$"
 
 Route4_Text_CrissyIntro::
-	.string "I came to [Mt. Moon] in search of\n"
-	.string "mushroom [Pokémon].$"
+	.string "I came to MT. MOON in search of\n"
+	.string "mushroom POKéMON.$"
 
 Route4_Text_CrissyDefeat::
 	.string "After all I did to catch them!$"
@@ -33,29 +33,29 @@ Route4_Text_CrissyPostBattle::
 	.string "I think I got them all.$"
 
 Route4_Text_MtMoonEntrance::
-	.string "[Mt. Moon]\n"
+	.string "MT. MOON\n"
 	.string "Tunnel Entrance$"
 
 Route4_Text_RouteSign::
-	.string "[Route 4]\n"
-	.string "[Mt. Moon] - [Cerulean City]$"
+	.string "ROUTE 4\n"
+	.string "MT. MOON - CERULEAN CITY$"
 
 Text_MegaPunchTeach::
 	.string "A punch of roaring ferocity!\p"
 	.string "Packed with destructive power!\p"
 	.string "When the chips are down,\n"
-	.string "[Mega Punch] is the ultimate attack!\l"
+	.string "MEGA PUNCH is the ultimate attack!\l"
 	.string "You agree, yes?\p"
 	.string "Now!\n"
-	.string "Let me teach it to your [Pokémon]!$"
+	.string "Let me teach it to your POKéMON!$"
 
 Text_MegaPunchDeclined::
 	.string "You'll be back when you understand\n"
-	.string "the worth of [Mega Punch].$"
+	.string "the worth of MEGA PUNCH.$"
 
 Text_MegaPunchWhichMon::
 	.string "Fine!\n"
-	.string "Which [Pokémon] will learn it?$"
+	.string "Which POKéMON will learn it?$"
 
 Text_MegaPunchTaught::
 	.string "Now, we are comrades in the way of\n"
@@ -68,18 +68,18 @@ Text_MegaKickTeach::
 	.string "A kick of brutal ferocity!\p"
 	.string "Packed with destructive power!\p"
 	.string "When you get right down to it,\n"
-	.string "[Mega Kick] is the ultimate attack!\l"
+	.string "MEGA KICK is the ultimate attack!\l"
 	.string "Don't you agree?\p"
 	.string "Okay!\n"
-	.string "I'll teach it to your [Pokémon]!$"
+	.string "I'll teach it to your POKéMON!$"
 
 Text_MegaKickDeclined::
 	.string "You'll come crawling back when you\n"
-	.string "realize the value of [Mega Kick].$"
+	.string "realize the value of MEGA KICK.$"
 
 Text_MegaKickWhichMon::
 	.string "All right!\n"
-	.string "Which [Pokémon] wants to learn it?$"
+	.string "Which POKéMON wants to learn it?$"
 
 Text_MegaKickTaught::
 	.string "Now, we are soul mates in the way\n"
@@ -89,9 +89,9 @@ Text_MegaKickTaught::
 	.string "only simple punching over there.$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
-	.string "Oh, wow, that's the [Boulder Badge]!\n"
-	.string "You got it from [Brock], didn't you?\p"
-	.string "[Brock] is cool. He's not just tough.\n"
+	.string "Oh, wow, that's the BOULDERBADGE!\n"
+	.string "You got it from BROCK, didn't you?\p"
+	.string "BROCK is cool. He's not just tough.\n"
 	.string "People like and respect him.\p"
-	.string "I want to become a [Gym Leader]\n"
+	.string "I want to become a GYM LEADER\n"
 	.string "like him.$"

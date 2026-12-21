@@ -62,9 +62,9 @@ VictoryRoad_3F_EventScript_Tyra::
 Text_DoubleEdgeTeach::
 	.string "You should be proud of yourself,\n"
 	.string "having battled your way through\l"
-	.string "[Victory Road] so courageously.\p"
+	.string "VICTORY ROAD so courageously.\p"
 	.string "In recognition of your feat,\n"
-	.string "I'll teach you [Double-Edge].\p"
+	.string "I'll teach you DOUBLE-EDGE.\p"
 	.string "Would you like me to teach that\n"
 	.string "technique?$"
 
@@ -73,12 +73,12 @@ Text_DoubleEdgeDeclined::
 	.string "anytime.$"
 
 Text_DoubleEdgeWhichMon::
-	.string "Which [Pokémon] should I teach\n"
-	.string "[Double-Edge]?$"
+	.string "Which POKéMON should I teach\n"
+	.string "DOUBLE-EDGE?$"
 
 Text_DoubleEdgeTaught::
 	.string "Keep that drive going for the\n"
-	.string "[Pokémon League]!\p"
+	.string "POKéMON LEAGUE!\p"
 	.string "Take a run at them and knock 'em\n"
 	.string "out!$"
 
@@ -89,11 +89,11 @@ VictoryRoad_3F_Text_GeorgeDefeat::
 	.string "The rumors were true!$"
 
 VictoryRoad_3F_Text_GeorgePostBattle::
-	.string "So, it was you who beat [Giovanni]\n"
-	.string "of [Team Rocket]?$"
+	.string "So, it was you who beat GIOVANNI\n"
+	.string "of TEAM ROCKET?$"
 
 VictoryRoad_3F_Text_AlexaIntro::
-	.string "[Trainers] live to seek stronger\n"
+	.string "TRAINERS live to seek stronger\n"
 	.string "opponents.$"
 
 VictoryRoad_3F_Text_AlexaDefeat::
@@ -122,39 +122,40 @@ VictoryRoad_3F_Text_ColbyDefeat::
 	.string "I don't believe it!$"
 
 VictoryRoad_3F_Text_ColbyPostBattle::
-	.string "All [Trainers] here are headed to\n"
-	.string "the [Pokémon League].\p"
+	.string "All TRAINERS here are headed to\n"
+	.string "the POKéMON LEAGUE.\p"
 	.string "Don't let down your guard.$"
 
 VictoryRoad_3F_Text_RayIntro::
-	.string "[Ray]: Together, the two of us are\n"
+	.string "RAY: Together, the two of us are\n"
 	.string "destined for greatness!$"
 
 VictoryRoad_3F_Text_RayDefeat::
-	.string "[Ray]: Ludicrous!\n"
+	.string "RAY: Ludicrous!\n"
 	.string "This can't be!$"
 
 VictoryRoad_3F_Text_RayPostBattle::
-	.string "[Ray]: You've beaten us.\n"
+	.string "RAY: You've beaten us.\n"
 	.string "Greatness remains elusive…$"
 
 VictoryRoad_3F_Text_RayNotEnoughMons::
-	.string "[Ray]: Together, the two of us are\n"
+	.string "RAY: Together, the two of us are\n"
 	.string "striving for the pinnacle.\p"
-	.string "We need you to bring two [Pokémon]\n"
+	.string "We need you to bring two POKéMON\n"
 	.string "into battle with us.$"
 
 VictoryRoad_3F_Text_TyraIntro::
-	.string "[Tyra]: We're trying to become\n"
+	.string "TYRA: We're trying to become\n"
 	.string "champions together.$"
 
 VictoryRoad_3F_Text_TyraDefeat::
-	.string "[Tyra]: Oh, but…$"
+	.string "TYRA: Oh, but…$"
 
 VictoryRoad_3F_Text_TyraPostBattle::
-	.string "[Tyra]: You've taught me that power\n"
+	.string "TYRA: You've taught me that power\n"
 	.string "can be infinite in shape and form.$"
 
 VictoryRoad_3F_Text_TyraNotEnoughMons::
-	.string "[Tyra]: You can't battle with us if\n"
-	.string "you have only one [Pokémon].$"
+	.string "TYRA: You can't battle with us if\n"
+	.string "you have only one POKéMON.$"
+

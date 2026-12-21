@@ -87,10 +87,10 @@ MtMoon_1F_Text_JovanIntro::
 	.string "Don't sneak up on me!$"
 
 MtMoon_1F_Text_JovanDefeat::
-	.string "My [Pokémon] won't do!$"
+	.string "My POKéMON won't do!$"
 
 MtMoon_1F_Text_JovanPostBattle::
-	.string "I have to find stronger [Pokémon].\n"
+	.string "I have to find stronger POKéMON.\n"
 	.string "Where might they be?$"
 
 MtMoon_1F_Text_IrisIntro::
@@ -114,26 +114,26 @@ MtMoon_1F_Text_KentDefeat::
 
 MtMoon_1F_Text_KentPostBattle::
 	.string "I saw them!\n"
-	.string "I'm sure they're from [Team Rocket]!$"
+	.string "I'm sure they're from TEAM ROCKET!$"
 
 MtMoon_1F_Text_RobbyIntro::
 	.string "You need to go through this cave\n"
-	.string "to get to [Cerulean City].$"
+	.string "to get to CERULEAN CITY.$"
 
 MtMoon_1F_Text_RobbyDefeat::
 	.string "I lost.$"
 
 MtMoon_1F_Text_RobbyPostBattle::
-	.string "[Zubat] is tough!\n"
+	.string "ZUBAT is tough!\n"
 	.string "But if you can catch one, you'll\l"
 	.string "be able to count on it.$"
 
 MtMoon_1F_Text_ZubatIsABloodsucker::
 	.string "Beware!\n"
-	.string "[Zubat] is a bloodsucker!$"
+	.string "ZUBAT is a bloodsucker!$"
 
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
 	.string "Hi, I'm excavating for fossils here\n"
-	.string "under [Mt. Moon].\p"
-	.string "Sometimes, [Brock] of [Pewter Gym]\n"
+	.string "under MT. MOON.\p"
+	.string "Sometimes, BROCK of PEWTER GYM\n"
 	.string "lends me a hand.$"

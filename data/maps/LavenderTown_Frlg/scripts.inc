@@ -60,28 +60,29 @@ LavenderTown_Text_JustImaginingWhiteHand::
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
 	.string "This town is known as the grave\n"
-	.string "site of [Pokémon].\p"
+	.string "site of POKéMON.\p"
 	.string "Memorial services are held in\n"
-	.string "[Pokémon Tower].$"
+	.string "POKéMON TOWER.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-	.string "Ghosts appeared in [Pokémon Tower].\p"
+	.string "Ghosts appeared in POKéMON TOWER.\p"
 	.string "I think they're the spirits of\n"
-	.string "[Pokémon] that the [Rockets] killed.$"
+	.string "POKéMON that the ROCKETS killed.$"
 
 LavenderTown_Text_TownSign::
-	.string "[Lavender Town]\n"
+	.string "LAVENDER TOWN\n"
 	.string "The Noble Purple Town$"
 
 LavenderTown_Text_SilphScopeNotice::
-	.string "New [Silph Scope]!\n"
+	.string "New SILPH SCOPE!\n"
 	.string "Make the Invisible Plain to See!\p"
-	.string "[Silph Co.]$"
+	.string "SILPH CO.$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-	.string "[Lavender Volunteer]\n"
-	.string "[Pokémon House]$"
+	.string "LAVENDER VOLUNTEER\n"
+	.string "POKéMON HOUSE$"
 
 LavenderTown_Text_PokemonTowerSign::
-	.string "[Pokémon Tower]\n"
-	.string "Becalm the Spirits of [Pokémon]$"
+	.string "POKéMON TOWER\n"
+	.string "Becalm the Spirits of POKéMON$"
+

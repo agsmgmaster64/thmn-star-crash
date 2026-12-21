@@ -30,11 +30,12 @@ ViridianCity_House_Text_NicknamingIsFun::
 	.string "names are easier to remember.$"
 
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
-	.string "My daddy loves [Pokémon], too.$"
+	.string "My daddy loves POKéMON, too.$"
 
 ViridianCity_House_Text_Speary::
-	.string "[Speary]: Tetweet!$"
+	.string "SPEARY: Tetweet!$"
 
 ViridianCity_House_Text_SpearowNameSpeary::
-	.string "[Spearow]\n"
-	.string "Name: [Speary]$"
+	.string "SPEAROW\n"
+	.string "Name: SPEARY$"
+

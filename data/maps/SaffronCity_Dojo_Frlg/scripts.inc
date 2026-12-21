@@ -151,8 +151,8 @@ SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 
 SaffronCity_Dojo_Text_MasterKoichiIntro::
 	.string "Grunt!\p"
-	.string "I am the [Karate Master]!\n"
-	.string "I am the [Leader] here!\p"
+	.string "I am the KARATE MASTER!\n"
+	.string "I am the LEADER here!\p"
 	.string "You wish to challenge us?\n"
 	.string "Expect no mercy!\p"
 	.string "Fwaaa!$"
@@ -166,7 +166,7 @@ SaffronCity_Dojo_Text_ChoosePrizedFightingMon::
 	.string "But, I beseech you, do not take\n"
 	.string "our emblem as your trophy!\p"
 	.string "In return, I will give you a prized\n"
-	.string "[Fighting Pokémon]!\p"
+	.string "FIGHTING POKéMON!\p"
 	.string "Choose whichever one you like!$"
 
 SaffronCity_Dojo_Text_StayAndTrainWithUs::
@@ -181,7 +181,7 @@ SaffronCity_Dojo_Text_MikeDefeat::
 	.string "I give up!$"
 
 SaffronCity_Dojo_Text_MikePostBattle::
-	.string "You wait 'til you see our [Master]!\n"
+	.string "You wait 'til you see our MASTER!\n"
 	.string "I'm a small fry compared to him!$"
 
 SaffronCity_Dojo_Text_HidekiIntro::
@@ -193,7 +193,7 @@ SaffronCity_Dojo_Text_HidekiDefeat::
 	.string "One point!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-	.string "Our [Master] is a pro fighter.\n"
+	.string "Our MASTER is a pro fighter.\n"
 	.string "Be prepared to lose!$"
 
 SaffronCity_Dojo_Text_AaronIntro::
@@ -213,7 +213,7 @@ SaffronCity_Dojo_Text_AaronPostBattle::
 SaffronCity_Dojo_Text_HitoshiIntro::
 	.string "Hwaah!\p"
 	.string "You're trespassing in our\n"
-	.string "[Fighting Dojo]!$"
+	.string "FIGHTING DOJO!$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat::
 	.string "Oof!\n"
@@ -225,15 +225,15 @@ SaffronCity_Dojo_Text_HitoshiPostBattle::
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
 	.string "You want the hard-kicking\n"
-	.string "[Hitmonlee]?$"
+	.string "HITMONLEE?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
 	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from the [Karate Master].$"
+	.string "from the KARATE MASTER.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
 	.string "You want the piston-punching\n"
-	.string "[Hitmonchan]?$"
+	.string "HITMONCHAN?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
 	.string "{PLAYER}は　カラテ　だいおう　から\n"
@@ -249,4 +249,5 @@ SaffronCity_Dojo_Text_GoesAroundComesAround::
 	.string "What goes around comes around.$"
 
 SaffronCity_Dojo_Text_FightingDojo::
-	.string "[Fighting Dojo]$"
+	.string "FIGHTING DOJO$"
+

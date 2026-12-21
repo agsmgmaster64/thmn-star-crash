@@ -57,23 +57,23 @@ Route12_EventScript_FishingSign::
 	end
 
 Route12_Text_MonSprawledOutInSlumber::
-	.string "A [Pokémon] is sprawled out in\n"
+	.string "A POKéMON is sprawled out in\n"
 	.string "a deep and comfortable slumber.$"
 
 Text_SnorlaxWokeUp::
-	.string "[Snorlax] woke up!\p"
+	.string "SNORLAX woke up!\p"
 	.string "It attacked in a grumpy rage!$"
 
 Text_SnorlaxReturnedToMountains::
-	.string "[Snorlax] calmed down.\n"
+	.string "SNORLAX calmed down.\n"
 	.string "It gave a huge yawn…\l"
 	.string "And returned to the mountains.$"
 
 Text_WantToUsePokeFlute::
-	.string "Want to use the [Poké Flute]?$"
+	.string "Want to use the POKé FLUTE?$"
 
 Text_PlayedPokeFlute::
-	.string "{PLAYER} played the [Poké Flute].$"
+	.string "{PLAYER} played the POKé FLUTE.$"
 
 Route12_Text_NedIntro::
 	.string "Yeah!\n"
@@ -95,24 +95,24 @@ Route12_Text_ChipDefeat::
 	.string "That one got away!$"
 
 Route12_Text_ChipPostBattle::
-	.string "With a better [Rod], I could catch\n"
-	.string "better [Pokémon]…$"
+	.string "With a better ROD, I could catch\n"
+	.string "better POKéMON…$"
 
 Route12_Text_JustinIntro::
-	.string "I'm searching for a [Moon Stone].\n"
+	.string "I'm searching for a MOON STONE.\n"
 	.string "Have you found one?$"
 
 Route12_Text_JustinDefeat::
 	.string "Oww!$"
 
 Route12_Text_JustinPostBattle::
-	.string "I could have made my [Pokémon]\n"
-	.string "evolve with a [Moon Stone].\p"
+	.string "I could have made my POKéMON\n"
+	.string "evolve with a MOON STONE.\p"
 	.string "I would have won then, I bet.$"
 
 Route12_Text_LucaIntro::
 	.string "Electricity is my specialty.\p"
-	.string "I don't know a thing about [Pokémon]\n"
+	.string "I don't know a thing about POKéMON\n"
 	.string "of the sea, though.$"
 
 Route12_Text_LucaDefeat::
@@ -120,11 +120,11 @@ Route12_Text_LucaDefeat::
 
 Route12_Text_LucaPostBattle::
 	.string "Water conducts electricity, so you\n"
-	.string "should zap sea [Pokémon].$"
+	.string "should zap sea POKéMON.$"
 
 Route12_Text_HankIntro::
-	.string "The [Fishing Fool] versus [Pokémon]\n"
-	.string "[Kid]!$"
+	.string "The FISHING FOOL versus POKéMON\n"
+	.string "KID!$"
 
 Route12_Text_HankDefeat::
 	.string "Touch too much!$"
@@ -132,7 +132,7 @@ Route12_Text_HankDefeat::
 Route12_Text_HankPostBattle::
 	.string "I guess you get to be good at\n"
 	.string "what you like.\p"
-	.string "Well, you beat me at [Pokémon],\n"
+	.string "Well, you beat me at POKéMON,\n"
 	.string "but you can't top me at fishing.$"
 
 Route12_Text_ElliotIntro::
@@ -156,47 +156,47 @@ Route12_Text_AndrewDefeat::
 	.string "Lost it!$"
 
 Route12_Text_AndrewPostBattle::
-	.string "What, [Magikarp]?\p"
+	.string "What, MAGIKARP?\p"
 	.string "I catch them all the time, sure.\n"
 	.string "But, boy are they wimpy.$"
 
 Route12_Text_RouteSign::
-	.string "[Route 12]\n"
-	.string "North to [Lavender]$"
+	.string "ROUTE 12 \n"
+	.string "North to LAVENDER$"
 
 Route12_Text_SportfishingArea::
-	.string "[Sportfishing Area]$"
+	.string "SPORTFISHING AREA$"
 
 Route12_Text_JesIntro::
-	.string "[Jes]: If I win, I'm going to\n"
-	.string "propose to [Gia].$"
+	.string "JES: If I win, I'm going to\n"
+	.string "propose to GIA.$"
 
 Route12_Text_JesDefeat::
-	.string "[Jes]: Oh, please, why couldn't you\n"
+	.string "JES: Oh, please, why couldn't you\n"
 	.string "let us win?$"
 
 Route12_Text_JesPostBattle::
-	.string "[Jes]: Oh, [Gia], forgive me,\n"
+	.string "JES: Oh, GIA, forgive me,\n"
 	.string "my love!$"
 
 Route12_Text_JesNotEnoughMons::
-	.string "[Jes]: [Gia] and I, we'll be\n"
+	.string "JES: GIA and I, we'll be\n"
 	.string "together forever.\p"
 	.string "We won't battle unless you have\n"
-	.string "two [Pokémon] of your own.$"
+	.string "two POKéMON of your own.$"
 
 Route12_Text_GiaIntro::
-	.string "[Gia]: Hey, [Jes]…\p"
+	.string "GIA: Hey, JES…\p"
 	.string "If we win, I'll marry you!$"
 
 Route12_Text_GiaDefeat::
-	.string "[Gia]: Oh, but why?$"
+	.string "GIA: Oh, but why?$"
 
 Route12_Text_GiaPostBattle::
-	.string "[Gia]: [Jes], you silly!\n"
+	.string "GIA: JES, you silly!\n"
 	.string "You ruined this!$"
 
 Route12_Text_GiaNotEnoughMons::
-	.string "[Gia]: I can't bear to battle\n"
-	.string "without my [Jes]!\p"
-	.string "Don't you have one more [Pokémon]?$"
+	.string "GIA: I can't bear to battle\n"
+	.string "without my JES!\p"
+	.string "Don't you have one more POKéMON?$"

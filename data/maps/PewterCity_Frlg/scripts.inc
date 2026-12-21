@@ -844,43 +844,43 @@ Text_DreamEaterTeach::
 	.string "Yawn!\n"
 	.string "I must have dozed off in the sun.\p"
 	.string "I had this weird dream about\n"
-	.string "a [Drowzee] eating my dream.\p"
+	.string "a DROWZEE eating my dream.\p"
 	.string "And…\n"
 	.string "I learned how to eat dreams…\p"
 	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a [Pokémon] so\n"
+	.string "Let me teach it to a POKéMON so\n"
 	.string "I can forget about it!$"
 
 Text_DreamEaterDeclined::
 	.string "…Snore…$"
 
 Text_DreamEaterWhichMon::
-	.string "Which [Pokémon] wants to learn\n"
-	.string "[Dream Eater]?$"
+	.string "Which POKéMON wants to learn\n"
+	.string "DREAM EATER?$"
 
 Text_DreamEaterTaught::
 	.string "…ZZZ…\n"
 	.string "I…can't eat…anymore…$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-	.string "[Clefairy] came from the moon.\n"
+	.string "CLEFAIRY came from the moon.\n"
 	.string "That's what the rumor is.\p"
-	.string "They appeared after [Moon Stones]\n"
-	.string "fell on [Mt. Moon].$"
+	.string "They appeared after MOON STONES\n"
+	.string "fell on MT. MOON.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious [Pokémon]\n"
-	.string "[Trainers] here.\p"
-	.string "They're all like [Bug Catchers],\n"
+	.string "There aren't many serious POKéMON\n"
+	.string "TRAINERS here.\p"
+	.string "They're all like BUG CATCHERS,\n"
 	.string "you know, just hobbyists.\p"
-	.string "But [Pewter Gym]'s [Brock] isn't like\n"
+	.string "But PEWTER GYM's BROCK isn't like\n"
 	.string "that, not one bit.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
-	.string "Did you check out the [Museum]?$"
+	.string "Did you check out the MUSEUM?$"
 
 PewterCity_Text_WerentThoseFossilsAmazing::
-	.string "Weren't those fossils from [Mt. Moon]\n"
+	.string "Weren't those fossils from MT. MOON\n"
 	.string "amazing?$"
 
 PewterCity_Text_ReallyYouHaveToGo::
@@ -888,7 +888,7 @@ PewterCity_Text_ReallyYouHaveToGo::
 	.string "You absolutely have to go!$"
 
 PewterCity_Text_ThisIsTheMuseum::
-	.string "This is it, the [Museum].\p"
+	.string "This is it, the MUSEUM.\p"
 	.string "You have to pay to get in, but it's\n"
 	.string "worth it. See you around!$"
 
@@ -901,40 +901,40 @@ PewterCity_Text_ThatsRightItsHardWork::
 	.string "It's hard work!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-	.string "I'm spraying [Repel] to keep wild\n"
-	.string "[Pokémon] out of my garden!$"
+	.string "I'm spraying REPEL to keep wild\n"
+	.string "POKéMON out of my garden!$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
-	.string "You're a [Trainer], right?\p"
-	.string "[Brock]'s looking for new\n"
+	.string "You're a TRAINER, right?\p"
+	.string "BROCK's looking for new\n"
 	.string "challengers. Follow me!$"
 
 PewterCity_Text_GoTakeOnBrock::
 	.string "If you have the right stuff,\n"
-	.string "go take on [Brock]!$"
+	.string "go take on BROCK!$"
 
 PewterCity_Text_TrainerTipsEarningEXP::
-	.string "[Trainer Tips]\p"
-	.string "All [Pokémon] that appear in battle,\n"
-	.string "however briefly, earn [Exp] Points.$"
+	.string "TRAINER TIPS\p"
+	.string "All POKéMON that appear in battle,\n"
+	.string "however briefly, earn EXP Points.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
-	.string "[Notice]!\p"
-	.string "Thieves have been stealing [Pokémon]\n"
-	.string "fossils from [Mt. Moon].\p"
-	.string "Please call the [Pewter Police] if\n"
+	.string "NOTICE!\p"
+	.string "Thieves have been stealing POKéMON\n"
+	.string "fossils from MT. MOON.\p"
+	.string "Please call the PEWTER POLICE if\n"
 	.string "you have any information.$"
 
 PewterCity_Text_MuseumOfScience::
-	.string "[Pewter Museum Of Science]$"
+	.string "PEWTER MUSEUM OF SCIENCE$"
 
 PewterCity_Text_GymSign::
-	.string "[Pewter City Pokémon Gym]\n"
-	.string "[Leader]: [Brock]\l"
-	.string "The Rock-Solid [Pokémon Trainer]!$"
+	.string "PEWTER CITY POKéMON GYM\n"
+	.string "LEADER: BROCK\l"
+	.string "The Rock-Solid POKéMON TRAINER!$"
 
 PewterCity_Text_CitySign::
-	.string "[Pewter City]\n"
+	.string "PEWTER CITY\n"
 	.string "A Stone Gray City$"
 
 PewterCity_Text_OhPlayer::
@@ -942,17 +942,17 @@ PewterCity_Text_OhPlayer::
 
 PewterCity_Text_AskedToDeliverThis::
 	.string "I'm glad I caught up to you.\n"
-	.string "I'm [Prof. Oak]'s [Aide].\p"
+	.string "I'm PROF. OAK's AIDE.\p"
 	.string "I've been asked to deliver this,\n"
 	.string "so here you go.$"
 
 PewterCity_Text_ReceivedRunningShoesFromAide::
 	.string "{PLAYER} received the\n"
-	.string "[Running Shoes] from the [Aide].$"
+	.string "RUNNING SHOES from the AIDE.$"
 
 PewterCity_Text_SwitchedShoesWithRunningShoes::
 	.string "{PLAYER} switched shoes with the\n"
-	.string "[Running Shoes].$"
+	.string "RUNNING SHOES.$"
 
 PewterCity_Text_ExplainRunningShoes::
 	.string "Press the B Button to run.\n"
@@ -960,14 +960,15 @@ PewterCity_Text_ExplainRunningShoes::
 
 PewterCity_Text_MustBeGoingBackToLab::
 	.string "Well, I must be going back to\n"
-	.string "the [Lab].\p"
+	.string "the LAB.\p"
 	.string "Bye-bye!$"
 
 PewterCity_Text_RunningShoesLetterFromMom::
 	.string "There's a letter attached…\p"
 	.string "Dear {PLAYER},\p"
-	.string "Here is a pair of [Running Shoes]\n"
+	.string "Here is a pair of RUNNING SHOES\n"
 	.string "for my beloved challenger.\p"
 	.string "Remember, I'll always cheer for\n"
 	.string "you! Don't ever give up!\p"
 	.string "From Mom$"
+

@@ -82,8 +82,9 @@ PokemonTower_6F_Text_BeGoneIntruders::
 
 PokemonTower_6F_Text_GhostWasCubonesMother::
 	.string "The ghost was the restless spirit\n"
-	.string "of [Cubone]'s mother!$"
+	.string "of CUBONE's mother!$"
 
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
 	.string "The mother's spirit was calmed.\p"
 	.string "It departed to the afterlife…$"
+

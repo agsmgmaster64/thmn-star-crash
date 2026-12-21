@@ -690,9 +690,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 {
     [CONTEST_CATEGORY_COOL] =
     {
-        .name = COMPOUND_STRING("[Cool]"),
+        .name = COMPOUND_STRING("COOL"),
         .condition = COMPOUND_STRING("coolness"),
-        .generic = COMPOUND_STRING("[Cool] Move"),
+        .generic = COMPOUND_STRING("COOL Move"),
         .negativeTrait = COMPOUND_STRING("shyness"),
         .ribbon = MON_DATA_COOL_RIBBON,
         .imageEffect = IMAGE_EFFECT_OUTLINE_COLORED,
@@ -709,9 +709,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_BEAUTY] =
     {
-        .name = COMPOUND_STRING("[Beauty]"),
+        .name = COMPOUND_STRING("BEAUTY"),
         .condition = COMPOUND_STRING("beauty"),
-        .generic = COMPOUND_STRING("[Beauty] Move"),
+        .generic = COMPOUND_STRING("BEAUTY Move"),
         .negativeTrait = COMPOUND_STRING("anxiety"),
         .ribbon = MON_DATA_BEAUTY_RIBBON,
         .imageEffect = IMAGE_EFFECT_SHIMMER,
@@ -728,9 +728,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_CUTE] =
     {
-        .name = COMPOUND_STRING("[Cute]"),
+        .name = COMPOUND_STRING("CUTE"),
         .condition = COMPOUND_STRING("cuteness"),
-        .generic = COMPOUND_STRING("[Cute] Move"),
+        .generic = COMPOUND_STRING("CUTE Move"),
         .negativeTrait = COMPOUND_STRING("laziness"),
         .ribbon = MON_DATA_CUTE_RIBBON,
         .imageEffect = IMAGE_EFFECT_POINTILLISM,
@@ -747,9 +747,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_SMART] =
     {
-        .name = COMPOUND_STRING("[Smart]"),
+        .name = COMPOUND_STRING("SMART"),
         .condition = COMPOUND_STRING("smartness"),
-        .generic = COMPOUND_STRING("[Smart] Move"),
+        .generic = COMPOUND_STRING("SMART Move"),
         .negativeTrait = COMPOUND_STRING("hesitancy"),
         .ribbon = MON_DATA_SMART_RIBBON,
         .imageEffect = IMAGE_EFFECT_CHARCOAL,
@@ -766,9 +766,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_TOUGH] =
     {
-        .name = COMPOUND_STRING("[Tough]"),
+        .name = COMPOUND_STRING("TOUGH"),
         .condition = COMPOUND_STRING("toughness"),
-        .generic = COMPOUND_STRING("[Tough] Move"),
+        .generic = COMPOUND_STRING("TOUGH Move"),
         .negativeTrait = COMPOUND_STRING("fear"),
         .ribbon = MON_DATA_TOUGH_RIBBON,
         .imageEffect = IMAGE_EFFECT_GRAYSCALE_LIGHT,

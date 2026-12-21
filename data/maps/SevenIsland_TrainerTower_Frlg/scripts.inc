@@ -28,20 +28,21 @@ SevenIsland_TrainerTower_Text_DarioPostBattle::
 
 SevenIsland_TrainerTower_Text_RodetteIntro::
 	.string "Somewhere on this island, peculiar\n"
-	.string "[Pokémon] are sleeping.$"
+	.string "POKéMON are sleeping.$"
 
 SevenIsland_TrainerTower_Text_RodetteDefeat::
-	.string "What an amazing [Trainer]!$"
+	.string "What an amazing TRAINER!$"
 
 SevenIsland_TrainerTower_Text_RodettePostBattle::
 	.string "Somewhere on this island, peculiar\n"
-	.string "[Pokémon] are sleeping.\p"
+	.string "POKéMON are sleeping.\p"
 	.string "Could it be that they're waiting\n"
 	.string "for you?$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerSign::
-	.string "[Trainer Tower Entrance]\n"
-	.string "Rise to the Challenge, [Trainers]!$"
+	.string "TRAINER TOWER ENTRANCE\n"
+	.string "Rise to the Challenge, TRAINERS!$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerAhead::
-	.string "[Trainer Tower Ahead]$"
+	.string "TRAINER TOWER AHEAD$"
+

@@ -151,15 +151,15 @@ MtMoon_B2F_Text_ThenThisFossilIsMine::
 	.string "Then this fossil is mine!$"
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
-	.string "Far away, on [Cinnabar Island],\n"
-	.string "there's a [Pokémon Lab].\p"
+	.string "Far away, on CINNABAR ISLAND,\n"
+	.string "there's a POKéMON LAB.\p"
 	.string "They do research on regenerating\n"
 	.string "fossils.$"
 
 MtMoon_B2F_Text_Grunt1Intro::
-	.string "We, [Team Rocket], shall find the\n"
+	.string "We, TEAM ROCKET, shall find the\n"
 	.string "fossils!\p"
-	.string "Reviving [Pokémon] from them will\n"
+	.string "Reviving POKéMON from them will\n"
 	.string "earn us huge riches!$"
 
 MtMoon_B2F_Text_Grunt1Defeat::
@@ -168,10 +168,10 @@ MtMoon_B2F_Text_Grunt1Defeat::
 
 MtMoon_B2F_Text_Grunt1PostBattle::
 	.string "You made me mad!\n"
-	.string "[Team Rocket] will blacklist you!$"
+	.string "TEAM ROCKET will blacklist you!$"
 
 MtMoon_B2F_Text_Grunt2Intro::
-	.string "We, [Team Rocket], are [Pokémon]\n"
+	.string "We, TEAM ROCKET, are POKéMON\n"
 	.string "gangsters!\l"
 	.string "We strike fear with our strength!$"
 
@@ -202,17 +202,18 @@ MtMoon_B2F_Text_Grunt4Defeat::
 	.string "I'm steamed!$"
 
 MtMoon_B2F_Text_Grunt4PostBattle::
-	.string "[Pokémon] lived here long before\n"
+	.string "POKéMON lived here long before\n"
 	.string "people came.$"
 
 MtMoon_B2F_Text_YouWantDomeFossil::
-	.string "Do you want the [Dome Fossil]?$"
+	.string "Do you want the DOME FOSSIL?$"
 
 MtMoon_B2F_Text_YouWantHelixFossil::
-	.string "Do you want the [Helix Fossil]?$"
+	.string "Do you want the HELIX FOSSIL?$"
 
 MtMoon_B2F_Text_ObtainedHelixFossil::
-	.string "Obtained the [Helix Fossil]!$"
+	.string "Obtained the HELIX FOSSIL!$"
 
 MtMoon_B2F_Text_ObtainedDomeFossil::
-	.string "Obtained the [Dome Fossil]!$"
+	.string "Obtained the DOME FOSSIL!$"
+

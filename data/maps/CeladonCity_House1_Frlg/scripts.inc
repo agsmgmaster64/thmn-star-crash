@@ -19,12 +19,13 @@ CeladonCity_House1_Text_SlotsReelInTheDough::
 	.string "big-time!$"
 
 CeladonCity_House1_Text_ShippedMonsAsSlotPrizes::
-	.string "[Chief]!\p"
+	.string "CHIEF!\p"
 	.string "We just shipped two thousand\n"
-	.string "more [Pokémon] as slot prizes\l"
+	.string "more POKéMON as slot prizes\l"
 	.string "again today!$"
 
 CeladonCity_House1_Text_DontTouchGameCornerPoster::
-	.string "Don't touch the poster at the [Game]\n"
-	.string "[Corner]!\p"
+	.string "Don't touch the poster at the GAME\n"
+	.string "CORNER!\p"
 	.string "There's no secret switch behind it!$"
+
