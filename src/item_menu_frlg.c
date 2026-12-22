@@ -1038,7 +1038,7 @@ static bool8 DoLoadBagGraphics(void)
         sBagMenuDisplay->data[0]++;
         break;
     case 3:
-        if (BagIsTutorial() == TRUE || gSaveBlock2Ptr->playerGender == MALE)
+        if (BagIsTutorial() == TRUE || gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
             LoadCompressedSpriteSheet(&gSpriteSheet_BagMale);
         else
             LoadCompressedSpriteSheet(&gSpriteSheet_BagFemale);

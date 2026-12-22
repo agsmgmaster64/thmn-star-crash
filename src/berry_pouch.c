@@ -784,7 +784,7 @@ static bool8 BerryPouchLoadGfx(void)
         break;
     case 2:
         LoadPalette(sBerryPouchBgPals, BG_PLTT_ID(0), 3 * PLTT_SIZE_4BPP);
-        if (gSaveBlock2Ptr->playerGender != MALE)
+        if (gSaveBlock2Ptr->playerGender != TRAINER_GENDER_MALE)
             LoadPalette(sBerryPouchBgPal0FemaleOverride, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         sBerryPouchDynamicResources->data[0]++;
         break;
@@ -1312,7 +1312,7 @@ static void BerryPouch_RemoveUsedItem(void)
 
 static void BerryPouch_BattleUse_BagMenu(u8 taskId)
 {
-    if (CannotUseItemsInBattle(gSpecialVar_ItemId, NULL))
+    if (CannotSelectItemsInBattle(gSpecialVar_ItemId, NULL))
     {
         DisplayItemMessageInBerryPouch(taskId, FONT_NORMAL, gStringVar4, Task_BerryPouch_DestroyDialogueWindowAndRefreshListMenu);
     }

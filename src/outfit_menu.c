@@ -469,7 +469,7 @@ static bool32 SetupOutfitMenu_Graphics(void)
         }
         break;
     case 2:
-        LoadPalette(&sPalette, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+        LoadPalette(sPalette, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         LoadPalette(GetTextWindowPalette(2), BG_PLTT_ID(15), PLTT_SIZE_4BPP);
         sOutfitMenu->gfxState++;
         break;

@@ -2028,7 +2028,7 @@ static bool8 SlotsTask_GraphicsInit(u8 * state, struct SlotMachineSetupTaskData 
         SetBgTilemapBuffer(2, ptr->bg2TilemapBuffer);
         CopyToBgTilemapBuffer(2, sBg_Tilemap, 0, 0x00);
         CopyBgTilemapBufferToVram(2);
-        LoadPalette(sBg_Pal, BG_PLTT_ID(0), sizeof(sBg_Pal));
+        LoadPalette(sBg_Pal[0], BG_PLTT_ID(0), sizeof(sBg_Pal));
         LoadPalette(sBgPal_MatchLines, BG_PLTT_ID(PALSLOT_LINE_BET), sizeof(sBgPal_MatchLines));
         LoadPalette(sCombosWindow_Pal, BG_PLTT_ID(7), sizeof(sCombosWindow_Pal));
         SetBackdropColor(RGB(30, 30, 31), pal);
@@ -2389,7 +2389,7 @@ static void Task_FlashWinningLine(u8 taskId)
         if (data[1] == 0)
         {
             u16 y = gSineTable[data[2]] >> 7;
-            LoadPalette(&sBgPal_PayoutLight[y], BG_PLTT_ID(1), sizeof(sBgPal_PayoutLight[0]));
+            LoadPalette(sBgPal_PayoutLight[y], BG_PLTT_ID(1), sizeof(sBgPal_PayoutLight[0]));
             data[2] += 32;
             data[2] &= 0x7F;
             data[1] = 8;
@@ -2428,7 +2428,7 @@ static void Task_FlashWinningLine(u8 taskId)
         }
         
         // Restore payout lights to normal color
-        LoadPalette(&sBg_Pal[1], BG_PLTT_ID(1), sizeof(sBg_Pal[1]));
+        LoadPalette(sBg_Pal[1], BG_PLTT_ID(1), sizeof(sBg_Pal[1]));
 
         CopyBgTilemapBufferToVram(2);
         data[0]++;

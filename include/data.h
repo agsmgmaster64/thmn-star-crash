@@ -373,16 +373,16 @@ static inline const u64 GetTrainerAIFlagsFromId(u16 trainerId)
 struct Outfit
 {
     u8 isHidden:1; //! Will not shows up in the menu if locked.
-    u32 prices[GENDER_COUNT]; //! heh
+    u32 prices[TRAINER_GENDER_COUNT]; //! heh
     const u8 *name;
     const u8 *desc;
-    u16 trainerPics[GENDER_COUNT];
-    u16 mugshotIds[GENDER_COUNT];
-    u16 avatarGfxIds[GENDER_COUNT][PLAYER_AVATAR_STATE_COUNT];
-    u16 animGfxIds[GENDER_COUNT][PLAYER_AVATAR_GFX_COUNT];
-    u8 hasBackPic[GENDER_COUNT];
+    u16 trainerPics[TRAINER_GENDER_COUNT];
+    u16 mugshotIds[TRAINER_GENDER_COUNT];
+    u16 avatarGfxIds[TRAINER_GENDER_COUNT][PLAYER_AVATAR_STATE_COUNT];
+    u16 animGfxIds[TRAINER_GENDER_COUNT][PLAYER_AVATAR_GFX_COUNT];
+    u8 hasBackPic[TRAINER_GENDER_COUNT];
     //! region map & frontier pass
-    const void *iconsRM[GENDER_COUNT]; //! region map
+    const void *iconsRM[TRAINER_GENDER_COUNT]; //! region map
     const void *iconsFP; //! frontier pass
 };
 

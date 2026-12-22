@@ -3225,7 +3225,7 @@ static u8 GetSelectedLayoutSection(u8 layout, u8 layer, s16 y, s16 x)
 static void CreatePlayerIcon(u16 tileTag, u16 palTag)
 {
     sPlayerIcon = AllocZeroed(sizeof(struct PlayerIcon));
-    if (gSaveBlock2Ptr->playerGender == FEMALE)
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
         DecompressDataWithHeaderWram(sPlayerIcon_Leaf, sPlayerIcon->tiles);
     else
         DecompressDataWithHeaderWram(sPlayerIcon_Red, sPlayerIcon->tiles);
@@ -3258,7 +3258,7 @@ static void CreatePlayerIconSprite(void)
         .callback = SpriteCallbackDummy
     };
 
-    if (gSaveBlock2Ptr->playerGender == FEMALE)
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
         spritePalette.data = sPlayerIcon_LeafPal;
 
     LoadSpriteSheet(&spriteSheet);

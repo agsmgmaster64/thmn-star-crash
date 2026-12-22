@@ -47,31 +47,31 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         //! DESC: trainer front & back pic index
         //! (see include/constants/trainers.h)
         .trainerPics = {
-            [MALE] =   TRAINER_PIC_RENKO,
-            [FEMALE] = TRAINER_PIC_MARIBEL,
+            [TRAINER_GENDER_MALE] =   TRAINER_PIC_RENKO,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_MARIBEL,
         },
 
         .hasBackPic = {
-            [MALE] = TRUE,
-            [FEMALE] = TRUE,
+            [TRAINER_GENDER_MALE] = TRUE,
+            [TRAINER_GENDER_FEMALE] = TRUE,
         },
 
         //! DESC: mugshot IDs for the mugshot feature
         .mugshotIds = {
-            [MALE] =   MUGSHOT_RENKO,
-            [FEMALE] = MUGSHOT_MARIBEL,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_RENKO,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_MARIBEL,
         },
 
         //! DESC: overworld avatars, consisting of: walking, cycling,
         //! surfing, and underwater. (see include/constants/event_object.h)
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_RENKO_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_RENKO_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_MARIBEL_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
@@ -82,7 +82,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         //! DESC: overworld anims, consisting of: field move, fishing,
         //! water, and decorating. (see include/constants/event_object.h)
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -90,7 +90,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_RENKO_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_RENKO_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -114,25 +114,25 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("The Alternate"),
         .desc = COMPOUND_STRING("The one you\ndidn't end up\nchoosing first."),
         .trainerPics = {
-            [MALE]   = TRAINER_PIC_MARIBEL,
-            [FEMALE] = TRAINER_PIC_RENKO
+            [TRAINER_GENDER_MALE]   = TRAINER_PIC_MARIBEL,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_RENKO
         },
         .hasBackPic = {
-            [MALE] = TRUE,
-            [FEMALE] = TRUE,
+            [TRAINER_GENDER_MALE] = TRUE,
+            [TRAINER_GENDER_FEMALE] = TRUE,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_MARIBEL,
-            [FEMALE] = MUGSHOT_RENKO,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_MARIBEL,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_RENKO,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_MARIBEL_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_MARIBEL_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_RENKO_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
@@ -140,7 +140,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -148,7 +148,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_MARIBEL_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_MARIBEL_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -166,25 +166,25 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("Young Start"),
         .desc = COMPOUND_STRING("Back in the\ngood old days."),
         .trainerPics = {
-            [MALE] =  TRAINER_PIC_RENKO_YOUNG,
-            [FEMALE] = TRAINER_PIC_MARIBEL_YOUNG,
+            [TRAINER_GENDER_MALE] =  TRAINER_PIC_RENKO_YOUNG,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_MARIBEL_YOUNG,
         },
         .hasBackPic = {
-            [MALE] = TRUE,
-            [FEMALE] = TRUE,
+            [TRAINER_GENDER_MALE] = TRUE,
+            [TRAINER_GENDER_FEMALE] = TRUE,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_RENKO,
-            [FEMALE] = MUGSHOT_MARIBEL,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_RENKO,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_MARIBEL,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_RENKO_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_RENKO_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_MARIBEL_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
@@ -192,7 +192,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -200,7 +200,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_RENKO_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_RENKO_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -218,25 +218,25 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("Altered Youth"),
         .desc = COMPOUND_STRING("Stop lying\nabout your past."),
         .trainerPics = {
-            [MALE]   = TRAINER_PIC_MARIBEL_YOUNG,
-            [FEMALE] = TRAINER_PIC_RENKO_YOUNG,
+            [TRAINER_GENDER_MALE]   = TRAINER_PIC_MARIBEL_YOUNG,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_RENKO_YOUNG,
         },
         .hasBackPic = {
-            [MALE] = TRUE,
-            [FEMALE] = TRUE,
+            [TRAINER_GENDER_MALE] = TRUE,
+            [TRAINER_GENDER_FEMALE] = TRUE,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_MARIBEL,
-            [FEMALE] = MUGSHOT_RENKO,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_MARIBEL,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_RENKO,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_MARIBEL_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_MARIBEL_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_RENKO_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
@@ -244,7 +244,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -252,7 +252,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_MARIBEL_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_MARIBEL_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -270,21 +270,21 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("Gigi Gremsplay"),
         .desc = COMPOUND_STRING("Cosplay of the\norange gremlin\nherself."),
         .trainerPics = {
-            [MALE]   = TRAINER_PIC_GIGI_MURIN,
-            [FEMALE] = TRAINER_PIC_GIGI_MURIN,
+            [TRAINER_GENDER_MALE]   = TRAINER_PIC_GIGI_MURIN,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_GIGI_MURIN,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_GIGI,
-            [FEMALE] = MUGSHOT_GIGI,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_GIGI,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_GIGI,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_GIGI_MURIN,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_RENKO_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_GIGI_MURIN,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
@@ -292,7 +292,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -300,7 +300,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_RENKO_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_RENKO_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -318,25 +318,25 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("Fire Red"),
         .desc = COMPOUND_STRING("fire"),
         .trainerPics = {
-            [MALE]   = TRAINER_PIC_RED,
-            [FEMALE] = TRAINER_PIC_LEAF,
+            [TRAINER_GENDER_MALE]   = TRAINER_PIC_RED,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_LEAF,
         },
         .hasBackPic = {
-            [MALE] = TRUE,
-            [FEMALE] = TRUE,
+            [TRAINER_GENDER_MALE] = TRUE,
+            [TRAINER_GENDER_FEMALE] = TRUE,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_MARIBEL,
-            [FEMALE] = MUGSHOT_RENKO,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_MARIBEL,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_RENKO,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_RED_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RED_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_MARIBEL_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_GREEN_NORMAL,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_GREEN_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_GREEN_SURF,
@@ -344,7 +344,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RED_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RED_FISH,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
@@ -352,7 +352,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_RED_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_RED_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_GREEN_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_GREEN_FISH,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -370,21 +370,21 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
         .name = COMPOUND_STRING("Tokai Teio"),
         .desc = COMPOUND_STRING("Cosplay of the\norange gremlin\nherself."),
         .trainerPics = {
-            [MALE]   = TRAINER_PIC_TOKAI_TEIO,
-            [FEMALE] = TRAINER_PIC_TOKAI_TEIO,
+            [TRAINER_GENDER_MALE]   = TRAINER_PIC_TOKAI_TEIO,
+            [TRAINER_GENDER_FEMALE] = TRAINER_PIC_TOKAI_TEIO,
         },
         .mugshotIds = {
-            [MALE] =   MUGSHOT_GIGI,
-            [FEMALE] = MUGSHOT_GIGI,
+            [TRAINER_GENDER_MALE] =   MUGSHOT_GIGI,
+            [TRAINER_GENDER_FEMALE] = MUGSHOT_GIGI,
         },
         .avatarGfxIds = {
-           [MALE] = {
+           [TRAINER_GENDER_MALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_TOKAI_TEIO,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_RENKO_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_RENKO_SURFING,
                [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_RENKO_UNDERWATER
            },
-           [FEMALE] = {
+           [TRAINER_GENDER_FEMALE] = {
                [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_TOKAI_TEIO,
                [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_MARIBEL_ACRO_BIKE,
                [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_MARIBEL_SURFING,
@@ -392,7 +392,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
            },
         },
         .animGfxIds = {
-            [MALE] = {
+            [TRAINER_GENDER_MALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_RENKO_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_RENKO_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_RENKO_WATERING,
@@ -400,7 +400,7 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
                 [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_RENKO_VS_SEEKER,
                 [PLAYER_AVATAR_GFX_VSSEEKER_BIKE] = OBJ_EVENT_GFX_RENKO_VS_SEEKER_BIKE
             },
-            [FEMALE] = {
+            [TRAINER_GENDER_FEMALE] = {
                 [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_MARIBEL_FIELD_MOVE,
                 [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_MARIBEL_FISHING,
                 [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_MARIBEL_WATERING,
