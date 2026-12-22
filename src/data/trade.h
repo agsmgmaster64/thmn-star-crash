@@ -981,7 +981,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_CHESTO_BERRY,
         .mailNum = -1,
         .otName = _("KOBE"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .language = LANGUAGE_ENGLISH,
         .metLocation = METLOC_IN_GAME_TRADE,
         .requestedSpecies = SPECIES_NORMAL_SEKIBANKI
@@ -999,7 +999,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_WOOD_MAIL,
         .mailNum = 0,
         .otName = _("ROMAN"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .language = LANGUAGE_ENGLISH,
         .metLocation = METLOC_IN_GAME_TRADE,
         .requestedSpecies = SPECIES_ATTACK_SUIKA
@@ -1017,7 +1017,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NUGGET,
         .mailNum = -1,
         .otName = _("Loop"), // errorperson
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .language = LANGUAGE_ENGLISH,
         .metLocation = MAPSEC_SAFARI_ZONE,
         .requestedSpecies = SPECIES_CHIBI_IKU
@@ -1035,7 +1035,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_DESTINY_KNOT,
         .mailNum = -1,
         .otName = _("ミうイドソ"),
-        .otGender = FEMALE,
+        .otGender = TRAINER_GENDER_FEMALE,
         .language = LANGUAGE_JAPANESE,
         .metLocation = METLOC_IN_GAME_TRADE,
         .requestedSpecies = SPECIES_NORMAL_RAIKO
@@ -1051,7 +1051,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
         .otName = _("REYLEY"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
     },
     [INGAME_TRADE_JYNX] = 
@@ -1065,7 +1065,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_FAB_MAIL,
         .mailNum = 3,
         .otName = _("DONTAE"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
     },
     [INGAME_TRADE_NIDORAN] = 
@@ -1080,7 +1080,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_GREEN_UFO,
         .mailNum = MAIL_NONE,
         .otName = _("SAIGE"),
-        .otGender = FEMALE,
+        .otGender = TRAINER_GENDER_FEMALE,
         .requestedSpecies = SPECIES_GOLIATH
 #else
         .nickname = _("MR. NIDO"),
@@ -1092,7 +1092,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_GREEN_UFO,
         .mailNum = MAIL_NONE,
         .otName = _("SAIGE"),
-        .otGender = FEMALE,
+        .otGender = TRAINER_GENDER_FEMALE,
         .requestedSpecies = SPECIES_GOLIATH
 #endif
     },
@@ -1107,7 +1107,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_BLOOMERS,
         .mailNum = MAIL_NONE,
         .otName = _("ELYSSA"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
     },
     [INGAME_TRADE_NIDORINOA] = 
@@ -1122,7 +1122,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = 255,
         .otName = _("TURNER"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
 #else
         .nickname = _("NINO"),
@@ -1134,7 +1134,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
         .otName = _("TURNER"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
 #endif
     },
@@ -1149,7 +1149,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
         .otName = _("HADEN"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
 #if defined(FIRERED)
         .requestedSpecies = SPECIES_GOLIATH
 #else
@@ -1167,7 +1167,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = 255,
         .otName = _("CLIFTON"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
     },
     [INGAME_TRADE_TANGELA] = 
@@ -1181,7 +1181,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_STARDUST,
         .mailNum = 255,
         .otName = _("NORMA"),
-        .otGender = FEMALE,
+        .otGender = TRAINER_GENDER_FEMALE,
         .requestedSpecies = SPECIES_GOLIATH
     },
     [INGAME_TRADE_SEEL] = 
@@ -1195,7 +1195,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_NONE,
         .mailNum = 255,
         .otName = _("GARETT"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .requestedSpecies = SPECIES_GOLIATH
     }
 };
@@ -1260,7 +1260,7 @@ static const struct RareWonderTrade sRareWonderTradeInfo[] =
         .personality = 0x8B,
         .heldItem = ITEM_DESTINY_KNOT,
         .otName = _("ミうイドソ"),
-        .otGender = FEMALE,
+        .otGender = TRAINER_GENDER_FEMALE,
         .language = LANGUAGE_JAPANESE,
         .metLevel = 35,
         .metLocation = METLOC_IN_GAME_TRADE,
@@ -1277,7 +1277,7 @@ static const struct RareWonderTrade sRareWonderTradeInfo[] =
         .personality = 0x7811C8AF, // Relaxed / Yin
         .heldItem = ITEM_NUGGET,
         .otName = _("Loop"), // errorperson
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .language = LANGUAGE_ENGLISH,
         .metLevel = 29,
         .metLocation = MAPSEC_SAFARI_ZONE,

@@ -522,7 +522,7 @@ const u8 gStatStageRatios[MAX_STAT_STAGE + 1][2] =
 
 // The classes used by other players in the Union Room.
 // These should correspond with the overworld graphics in sUnionRoomObjGfxIds
-const u16 gUnionRoomFacilityClasses[NUM_UNION_ROOM_CLASSES * GENDER_COUNT] =
+const u16 gUnionRoomFacilityClasses[NUM_UNION_ROOM_CLASSES * TRAINER_GENDER_COUNT] =
 {
     // Male classes
     FACILITY_CLASS_COOLTRAINER_M,
@@ -595,16 +595,16 @@ static const struct SpriteTemplate sTrainerBackSpriteTemplate =
 };
 
 #define NUM_SECRET_BASE_CLASSES 5
-static const u8 sSecretBaseFacilityClasses[GENDER_COUNT][NUM_SECRET_BASE_CLASSES] =
+static const u8 sSecretBaseFacilityClasses[TRAINER_GENDER_COUNT][NUM_SECRET_BASE_CLASSES] =
 {
-    [MALE] = {
+    [TRAINER_GENDER_MALE] = {
         FACILITY_CLASS_YOUNGSTER,
         FACILITY_CLASS_BUG_CATCHER,
         FACILITY_CLASS_RICH_BOY,
         FACILITY_CLASS_CAMPER,
         FACILITY_CLASS_COOLTRAINER_M
     },
-    [FEMALE] = {
+    [TRAINER_GENDER_FEMALE] = {
         FACILITY_CLASS_LASS,
         FACILITY_CLASS_SCHOOL_KID_F,
         FACILITY_CLASS_LADY,
@@ -738,7 +738,7 @@ UNUSED static const struct BoxPokemon sBoxPokemonConstantsFit =
     .metLocation = min(MAPSEC_COUNT, min(METLOC_SPECIAL_EGG, min(METLOC_IN_GAME_TRADE, METLOC_FATEFUL_ENCOUNTER))),
     .metLevel = MAX_LEVEL,
     .metGame = NUM_VERSIONS, // NOTE: NUM_VERSIONS is inclusive!
-    .otGender = GENDER_COUNT - 1,
+    .otGender = TRAINER_GENDER_COUNT - 1,
     .hpIV = MAX_PER_STAT_IVS,
     .attackIV = MAX_PER_STAT_IVS,
     .defenseIV = MAX_PER_STAT_IVS,
@@ -1681,14 +1681,20 @@ u32 CountAliveMonsInBattle(u8 caseId, enum BattlerId battler)
         for (i = 0; i < gBattlersCount; i++)
         {
             if (i != battler && IsBattlerAlive(i))
-                aliveMonCount++;
+            {
+                if (GetConfig(B_COMMANDER) < GEN_CHAMPIONS || gBattleMons[i].volatiles.semiInvulnerable != STATE_COMMANDER)
+                    aliveMonCount++;
+            }
         }
         break;
     case BATTLE_ALIVE_EXCEPT_BATTLER_SIDE:
         for (i = 0; i < gBattlersCount; i++)
         {
             if (i != battler && i != GetPartnerBattler(battler) && IsBattlerAlive(i))
-                aliveMonCount++;
+            {
+                if (GetConfig(B_COMMANDER) < GEN_CHAMPIONS || gBattleMons[i].volatiles.semiInvulnerable != STATE_COMMANDER)
+                    aliveMonCount++;
+            }
         }
         break;
     case BATTLE_ALIVE_SIDE:
@@ -5141,9 +5147,9 @@ enum TrainerPicID FacilityClassToPicIndex(u16 facilityClass)
     return gFacilityClassToPicIndex[facilityClass];
 }
 
-enum TrainerPicID PlayerGenderToFrontTrainerPicId(enum Gender playerGender)
+enum TrainerPicID PlayerGenderToFrontTrainerPicId(enum TrainerGender playerGender)
 {
-    if (playerGender != MALE)
+    if (playerGender != TRAINER_GENDER_MALE)
         return FacilityClassToPicIndex(FACILITY_CLASS_MARIBEL);
     else
         return FacilityClassToPicIndex(FACILITY_CLASS_RENKO);

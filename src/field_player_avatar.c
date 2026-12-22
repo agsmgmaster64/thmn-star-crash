@@ -273,7 +273,7 @@ static bool8 (*const sArrowWarpMetatileBehaviorChecks[])(u8) =
     [DIR_EAST - 1]  = MetatileBehavior_IsEastArrowWarp,
 };
 
-static const u8 sRivalAvatarGfxIds[][GENDER_COUNT] =
+static const u8 sRivalAvatarGfxIds[][TRAINER_GENDER_COUNT] =
 {
     [PLAYER_AVATAR_STATE_NORMAL]     = {OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL,     OBJ_EVENT_GFX_RIVAL_MAY_NORMAL},
     [PLAYER_AVATAR_STATE_BIKE]       = {OBJ_EVENT_GFX_RIVAL_BRENDAN_ACRO_BIKE,  OBJ_EVENT_GFX_RIVAL_MAY_ACRO_BIKE},
@@ -281,7 +281,7 @@ static const u8 sRivalAvatarGfxIds[][GENDER_COUNT] =
     [PLAYER_AVATAR_STATE_UNDERWATER] = {OBJ_EVENT_GFX_RENKO_UNDERWATER,       OBJ_EVENT_GFX_MARIBEL_UNDERWATER},
 };
 
-static const u8 sRivalGfxIds[][GENDER_COUNT] =
+static const u8 sRivalGfxIds[][TRAINER_GENDER_COUNT] =
 {
     [PLAYER_AVATAR_GFX_FIELD_MOVE] = {OBJ_EVENT_GFX_RIVAL_BRENDAN_FIELD_MOVE, OBJ_EVENT_GFX_RIVAL_MAY_FIELD_MOVE},
     [PLAYER_AVATAR_GFX_FISHING]    = {OBJ_EVENT_GFX_RENKO_FISHING,          OBJ_EVENT_GFX_MARIBEL_FISHING},
@@ -289,16 +289,16 @@ static const u8 sRivalGfxIds[][GENDER_COUNT] =
     [PLAYER_AVATAR_GFX_VSSEEKER]   = {OBJ_EVENT_GFX_RIVAL_BRENDAN_FIELD_MOVE, OBJ_EVENT_GFX_RIVAL_MAY_FIELD_MOVE},
 };
 
-static const u8 sFRLGAvatarGfxIds[GENDER_COUNT] =
+static const u8 sFRLGAvatarGfxIds[TRAINER_GENDER_COUNT] =
 {
-    [MALE]   = OBJ_EVENT_GFX_RED,
-    [FEMALE] = OBJ_EVENT_GFX_LEAF
+    [TRAINER_GENDER_MALE]   = OBJ_EVENT_GFX_RED,
+    [TRAINER_GENDER_FEMALE] = OBJ_EVENT_GFX_LEAF
 };
 
-static const u8 sRSAvatarGfxIds[GENDER_COUNT] =
+static const u8 sRSAvatarGfxIds[TRAINER_GENDER_COUNT] =
 {
-    [MALE]   = OBJ_EVENT_GFX_LINK_RS_BRENDAN,
-    [FEMALE] = OBJ_EVENT_GFX_LINK_RS_MAY
+    [TRAINER_GENDER_MALE]   = OBJ_EVENT_GFX_LINK_RS_BRENDAN,
+    [TRAINER_GENDER_FEMALE] = OBJ_EVENT_GFX_LINK_RS_MAY
 };
 
 static const u8 sPlayerAvatarGfxToStateFlag[4] =
@@ -1588,7 +1588,7 @@ void StopPlayerAvatar(void)
     }
 }
 
-u16 GetRivalAvatarGraphicsIdByStateIdAndGender(u8 state, enum Gender gender)
+u16 GetRivalAvatarGraphicsIdByStateIdAndGender(u8 state, enum TrainerGender gender)
 {
     if (IS_FRLG)
         return GetPlayerAvatarGraphicsIdByStateIdAndGender(state, gender);
@@ -1596,7 +1596,7 @@ u16 GetRivalAvatarGraphicsIdByStateIdAndGender(u8 state, enum Gender gender)
         return sRivalAvatarGfxIds[state][gender];
 }
 
-static u16 GetPlayerAvatarGraphicsIdByOutfitStateIdGenderAndIsAnim(u8 outfit, u8 state, u8 gender, bool32 isAnim)
+static u16 GetPlayerAvatarGraphicsIdByOutfitStateIdGenderAndIsAnim(u8 outfit, u8 state, enum TrainerGender gender, bool32 isAnim)
 {
     if (isAnim)
         return gOutfits[outfit].animGfxIds[gender][state];
@@ -1604,27 +1604,27 @@ static u16 GetPlayerAvatarGraphicsIdByOutfitStateIdGenderAndIsAnim(u8 outfit, u8
         return gOutfits[outfit].avatarGfxIds[gender][state];
 }
 
-u16 GetPlayerAvatarGraphicsIdByOutfitStateIdAndGender(u8 outfit, u8 state, u8 gender)
+u16 GetPlayerAvatarGraphicsIdByOutfitStateIdAndGender(u8 outfit, u8 state, enum TrainerGender gender)
 {
     return GetPlayerAvatarGraphicsIdByOutfitStateIdGenderAndIsAnim(outfit, state, gender, FALSE);
 }
 
-u16 GetPlayerAnimGraphicsIdByOutfitStateIdAndGender(u8 outfit, u8 state, u8 gender)
+u16 GetPlayerAnimGraphicsIdByOutfitStateIdAndGender(u8 outfit, u8 state, enum TrainerGender gender)
 {
     return GetPlayerAvatarGraphicsIdByOutfitStateIdGenderAndIsAnim(outfit, state, gender, TRUE);
 }
 
-u16 GetPlayerAvatarGraphicsIdByStateIdAndGender(u8 state, u8 gender)
+u16 GetPlayerAvatarGraphicsIdByStateIdAndGender(u8 state, enum TrainerGender gender)
 {
     return GetPlayerAvatarGraphicsIdByOutfitStateIdAndGender(gSaveBlock3Ptr->currOutfitId, state, gender);
 }
 
-u16 GetFRLGAvatarGraphicsIdByGender(enum Gender gender)
+u16 GetFRLGAvatarGraphicsIdByGender(enum TrainerGender gender)
 {
     return sFRLGAvatarGfxIds[gender];
 }
 
-u16 GetRSAvatarGraphicsIdByGender(enum Gender gender)
+u16 GetRSAvatarGraphicsIdByGender(enum TrainerGender gender)
 {
     return sRSAvatarGfxIds[gender];
 }

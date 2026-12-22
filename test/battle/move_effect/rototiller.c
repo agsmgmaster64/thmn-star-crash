@@ -78,8 +78,8 @@ DOUBLE_BATTLE_TEST("Rototiller fails if there are no valid targets (Double Battl
 SINGLE_BATTLE_TEST("Rototiller doesn't affect Pokémon that are semi-invulnerable")
 {
     GIVEN {
-        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_NATURE);
-        ASSUME(GetMoveEffect(MOVE_DIG) == EFFECT_SEMI_INVULNERABLE);
+        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_GRASS);
+        ASSUME(IsTwoTurnSemiInvulnerableMove(MOVE_DIG));
         PLAYER(SPECIES_TANGELA);
         OPPONENT(SPECIES_TANGELA);
     } WHEN {
@@ -100,10 +100,10 @@ SINGLE_BATTLE_TEST("Rototiller doesn't affect Pokémon that are semi-invulnerabl
 SINGLE_BATTLE_TEST("Rototiller fails if the only valid target is semi-invulnerable")
 {
     GIVEN {
-        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_NATURE);
-        ASSUME(GetSpeciesType(SPECIES_WOBBUFFET, 0) != TYPE_NATURE);
-        ASSUME(GetSpeciesType(SPECIES_WOBBUFFET, 1) != TYPE_NATURE);
-        ASSUME(GetMoveEffect(MOVE_DIG) == EFFECT_SEMI_INVULNERABLE);
+        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_GRASS);
+        ASSUME(GetSpeciesType(SPECIES_WOBBUFFET, 0) != TYPE_GRASS);
+        ASSUME(GetSpeciesType(SPECIES_WOBBUFFET, 1) != TYPE_GRASS);
+        ASSUME(IsTwoTurnSemiInvulnerableMove(MOVE_DIG));
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_TANGELA);
     } WHEN {

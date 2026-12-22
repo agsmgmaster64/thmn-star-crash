@@ -1060,39 +1060,39 @@ static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} is selected.");
 
 static const struct StorageMessage sMessages[] =
 {
-    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Exit from the Box?"),         MSG_VAR_NONE},
-    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("What do you want to do?"),    MSG_VAR_NONE},
-    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Please pick a theme."),       MSG_VAR_NONE},
-    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pick the wallpaper."),        MSG_VAR_NONE},
-    [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                          MSG_VAR_MON_NAME_1},
-    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Jump to which Box?"),         MSG_VAR_NONE},
-    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Deposit in which Box?"),      MSG_VAR_NONE},
-    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} was deposited."), MSG_VAR_MON_NAME_1},
-    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("The Box is full."),           MSG_VAR_NONE},
-    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Release this Puppet?"),       MSG_VAR_NONE},
-    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} was released."),  MSG_VAR_RELEASE_MON_1},
-    [MSG_BYE_BYE]                = {COMPOUND_STRING("Bye-bye, {DYNAMIC 0}!"),      MSG_VAR_RELEASE_MON_3},
-    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your Puppet."),          MSG_VAR_NONE},
-    [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last Puppet!"),   MSG_VAR_NONE},
-    [MSG_PARTY_FULL]             = {gText_YourPartysFull,                          MSG_VAR_NONE},
-    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a Puppet!"),   MSG_VAR_NONE},
-    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),   MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an Egg."),  MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Can't release a fused mon."), MSG_VAR_NONE},
-    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continue Box operations?"),   MSG_VAR_NONE},
-    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),     MSG_VAR_MON_NAME_1},
-    [MSG_WORRIED]                = {COMPOUND_STRING("Was it worried about you?"),  MSG_VAR_NONE},
-    [MSG_SURPRISE]               = {COMPOUND_STRING("… … … … !"),                  MSG_VAR_NONE},
-    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Please remove the MAIL."),    MSG_VAR_NONE},
-    [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                          MSG_VAR_ITEM_NAME},
-    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("Give to a Puppet?"),          MSG_VAR_NONE},
-    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Placed item in the Bag."),    MSG_VAR_ITEM_NAME},
-    [MSG_BAG_FULL]               = {COMPOUND_STRING("The Bag is full."),           MSG_VAR_NONE},
-    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Put this item in the Bag?"),  MSG_VAR_NONE},
-    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),   MSG_VAR_ITEM_NAME},
-    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),    MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("MAIL can't be stored!"),      MSG_VAR_NONE},
-    [MSG_NUZLOCKE]               = {COMPOUND_STRING("{PKMN} fainted in Nuzlocke!"), MSG_VAR_NONE},
+    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Exit from the Box?"),             MSG_VAR_NONE},
+    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("What do you want to do?"),        MSG_VAR_NONE},
+    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Please pick a theme."),           MSG_VAR_NONE},
+    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pick the wallpaper."),            MSG_VAR_NONE},
+    [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                              MSG_VAR_MON_NAME_1},
+    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Jump to which Box?"),             MSG_VAR_NONE},
+    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Deposit in which Box?"),          MSG_VAR_NONE},
+    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} was deposited."),     MSG_VAR_MON_NAME_1},
+    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("The Box is full."),               MSG_VAR_NONE},
+    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Release this Puppet?"),           MSG_VAR_NONE},
+    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} was released."),      MSG_VAR_RELEASE_MON_1},
+    [MSG_BYE_BYE]                = {COMPOUND_STRING("Bye-bye, {DYNAMIC 0}!"),          MSG_VAR_RELEASE_MON_3},
+    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your Puppet."),              MSG_VAR_NONE},
+    [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last Puppet!"),       MSG_VAR_NONE},
+    [MSG_PARTY_FULL]             = {gText_YourPartysFull,                              MSG_VAR_NONE},
+    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a Puppet!"),       MSG_VAR_NONE},
+    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),       MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an Egg."),      MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Can't release a fused Puppet."),  MSG_VAR_NONE},
+    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continue Box operations?"),       MSG_VAR_NONE},
+    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),         MSG_VAR_MON_NAME_1},
+    [MSG_WORRIED]                = {COMPOUND_STRING("Was it worried about you?"),      MSG_VAR_NONE},
+    [MSG_SURPRISE]               = {COMPOUND_STRING("… … … … !"),                      MSG_VAR_NONE},
+    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Please remove the MAIL."),        MSG_VAR_NONE},
+    [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                              MSG_VAR_ITEM_NAME},
+    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("Give to a Puppet?"),              MSG_VAR_NONE},
+    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Placed item in the Bag."),        MSG_VAR_ITEM_NAME},
+    [MSG_BAG_FULL]               = {COMPOUND_STRING("The Bag is full."),               MSG_VAR_NONE},
+    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Put this item in the Bag?"),      MSG_VAR_NONE},
+    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),       MSG_VAR_ITEM_NAME},
+    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),        MSG_VAR_ITEM_NAME},
+    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("MAIL can't be stored!"),          MSG_VAR_NONE},
+    [MSG_NUZLOCKE]               = {COMPOUND_STRING("{PKMN} fainted in Nuzlocke!"),    MSG_VAR_NONE},
 };
 
 static const struct WindowTemplate sYesNoWindowTemplate =
@@ -1730,6 +1730,9 @@ void ResetPokemonStorageSystem(void)
 
     for (boxId = 0; boxId < TOTAL_BOXES_COUNT; boxId++)
         SetBoxWallpaper(boxId, boxId % (MAX_DEFAULT_WALLPAPER + 1));
+
+    for (u32 fusions = 0; fusions < MAX_FUSION_STORAGE; fusions++)
+        ZeroMonData(&gPokemonStoragePtr->fusions[fusions]);
 
     ResetWaldaWallpaper();
 }

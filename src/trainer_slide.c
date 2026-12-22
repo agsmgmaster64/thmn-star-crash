@@ -42,6 +42,8 @@
 #include "trainer_slide.h"
 #include "battle_message.h"
 
+#include "data/trainer_slide.h"
+
 static u32 BattlerHPPercentage(enum BattlerId battler, enum ComparisonOperators operation, u32 threshold);
 static u32 GetPartyMonCount(u32 lastId, struct Pokemon *party, bool32 onlyAlive);
 static bool32 DoesTrainerHaveSlideMessage(enum DifficultyLevel difficulty, u32 trainerId, u32 slideId);
@@ -55,31 +57,6 @@ static bool32 ShouldRunTrainerSlideLastHalfHP(u32 lastId, enum BattlerId battler
 static bool32 ShouldRunTrainerSlideLastLowHp(u32 lastId, enum BattlerId battler, enum TrainerSlideType slideId);
 static void SetTrainerSlideParameters(enum BattlerId battler, u32* lastId, u32* trainerId, u32* retValue);
 static bool32 IsSlideInitalizedOrPlayed(enum BattlerId battler, enum TrainerSlideType slideId);
-
-// Partner trainers must be added as TRAINER_PARTNER(PARTNER_XXXX)
-static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_COUNT)][TRAINER_SLIDE_COUNT] =
-{
-    [DIFFICULTY_NORMAL] =
-    {
-        [TRAINER_ROXANNE_1] =
-        {
-            [TRAINER_SLIDE_OPPONENT_LAST_SWITCHIN] = COMPOUND_STRING("Uh oh."),
-            [TRAINER_SLIDE_OPPONENT_LAST_LOW_HP] = COMPOUND_STRING("I'm in danger."),
-        },
-        [TRAINER_MAY_RUSTBORO_TREECKO] =
-        {
-            [TRAINER_SLIDE_OPPONENT_LAST_SWITCHIN] = COMPOUND_STRING("You certainly are stronger than I thought!"),
-            [TRAINER_SLIDE_OPPONENT_LAST_LOW_HP] = COMPOUND_STRING("Getting close, huh?"),
-        },
-    },
-};
-
-static const u8* const sFrontierTrainerSlides[DIFFICULTY_COUNT][FRONTIER_TRAINERS_COUNT][TRAINER_SLIDE_COUNT] =
-{
-    [DIFFICULTY_NORMAL] =
-    {
-    },
-};
 
 #define TRAINER_RED_TEST    1
 #define TRAINER_LEAF_TEST   2

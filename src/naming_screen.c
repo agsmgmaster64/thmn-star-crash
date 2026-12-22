@@ -1920,7 +1920,15 @@ static void BufferCharacter(u8 ch)
 
 static void SaveInputText(void)
 {
-    StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
+    for (u32 i = 0; i < sNamingScreen->template->maxChars; i++)
+    {
+        // destBuffer contains the default text, we overwrite it only if the input/textBuffer contains a non blank character
+        if (sNamingScreen->textBuffer[i] != CHAR_SPACE && sNamingScreen->textBuffer[i] != EOS)
+        {
+            StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
+            break;
+        }
+    }
 }
 
 static void LoadGfx(void)
@@ -1941,7 +1949,7 @@ static void CreateHelperTasks(void)
 
 static void LoadPalettes(void)
 {
-    LoadPalette(gNamingScreenMenu_Pal, BG_PLTT_ID(0), sizeof(gNamingScreenMenu_Pal));
+    LoadPalette(gNamingScreenMenu_Pal[0], BG_PLTT_ID(0), sizeof(gNamingScreenMenu_Pal));
     LoadPalette(sKeyboard_Pal, BG_PLTT_ID(10), sizeof(sKeyboard_Pal));
     LoadPalette(GetTextWindowPalette(2), BG_PLTT_ID(11), PLTT_SIZE_4BPP);
 }
