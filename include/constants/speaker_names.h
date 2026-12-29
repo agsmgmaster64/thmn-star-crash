@@ -35,6 +35,9 @@ enum SpeakerNames {
     SP_NAME_MCQUEEN,
     SP_NAME_TEIO,
     SP_NAME_NICE_NATURE,
+    SP_NAME_SAKURA_CHIYONO_O,
+    SP_NAME_SUSIE,
+    SP_NAME_NOELLE,
     SP_NAME_COUNT
 };
 

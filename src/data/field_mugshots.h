@@ -52,6 +52,8 @@ static const u32 sFieldMugshotGfx_SusieDeadpan[] = INCGFX_U32("graphics/field_mu
 static const u32 sFieldMugshotGfx_SusieWhereAreWe[] = INCGFX_U32("graphics/field_mugshots/susie/where_are_we.png", ".4bpp.smol");
 static const u32 sFieldMugshotGfx_SusieLookAwaySerious[] = INCGFX_U32("graphics/field_mugshots/susie/look_away_serious.png", ".4bpp.smol");
 static const u32 sFieldMugshotGfx_SusieLookDownSerious[] = INCGFX_U32("graphics/field_mugshots/susie/look_down_serious.png", ".4bpp.smol");
+static const u32 sFieldMugshotGfx_SusieLookAwaySmile[] = INCGFX_U32("graphics/field_mugshots/susie/look_away_smile.png", ".4bpp.smol");
+static const u32 sFieldMugshotGfx_SusieClosedEyeHappy[] = INCGFX_U32("graphics/field_mugshots/susie/closed_eye_happy.png", ".4bpp.smol");
 static const u16 sFieldMugshotPal_SusieGeneral[] = INCGFX_U16("graphics/field_mugshots/susie/happy.png", ".gbapal");
 
 static const u32 sFieldMugshotGfx_ChiyonoNormal[] = INCGFX_U32("graphics/field_mugshots/chiyono/normal.png", ".4bpp.smol");
@@ -176,6 +178,20 @@ static const struct MugshotGfx sFieldMugshots[MUGSHOT_COUNT][EMOTE_COUNT] =
         [EMOTE_ALT_10] =
         {
             .gfx = sFieldMugshotGfx_SusieLookAwaySerious,
+            .pal = sFieldMugshotPal_SusieGeneral,
+            .x = MUGSHOT_X,
+            .y = MUGSHOT_Y,
+        },
+        [EMOTE_ALT_11] =
+        {
+            .gfx = sFieldMugshotGfx_SusieLookAwaySmile,
+            .pal = sFieldMugshotPal_SusieGeneral,
+            .x = MUGSHOT_X,
+            .y = MUGSHOT_Y,
+        },
+        [EMOTE_ALT_12] =
+        {
+            .gfx = sFieldMugshotGfx_SusieClosedEyeHappy,
             .pal = sFieldMugshotPal_SusieGeneral,
             .x = MUGSHOT_X,
             .y = MUGSHOT_Y,

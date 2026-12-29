@@ -690,7 +690,7 @@
 #define FLAG_BANK_SAVE_MONEY  0x27F
 #define FLAG_DERBY_RESET  0x280
 #define FLAG_DERBY_NICKNAME  0x281
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
+#define FLAG_SPAWN_INVISIBLE  0x282
 #define FLAG_UNUSED_0x283  0x283 // Unused Flag
 #define FLAG_UNUSED_0x284  0x284 // Unused Flag
 #define FLAG_UNUSED_0x285  0x285 // Unused Flag
